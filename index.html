@@ -1,84 +1,122 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Santhosh Kumar Guguloth</title>
-
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            max-width: 850px;
-            margin: 60px auto;
-            padding: 20px;
-            line-height: 1.7;
-            color: #333;
-        }
-        h1, h2 {
-            color: #163b65;
-        }
-        a {
-            color: #2166ad;
-        }
-        nav a {
-            margin-right: 20px;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Santhosh Kumar Guguloth — AI/ML researcher at IIT Bombay working on reinforcement learning, multi-agent systems, and decision-making under imperfect information.">
+  <meta name="theme-color" content="#faf9f6">
+  <title>Santhosh Kumar Guguloth | AI &amp; ML Research</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
-
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="page">
+    <aside class="profile" aria-label="Profile and contact">
+      <a class="wordmark" href="#about">SKG<span aria-hidden="true">.</span></a>
+      <img class="portrait" src="images/santhosh.jpg" alt="Santhosh Kumar Guguloth" width="280" height="310">
+      <p class="eyebrow">AI / ML Researcher</p>
+      <p class="profile-name">Santhosh Kumar<br>Guguloth</p>
+      <p class="affiliation">Computer Science &amp; Engineering<br>Indian Institute of Technology Bombay</p>
+      <p class="fellowship">Prime Minister’s Research Fellow</p>
+      <a class="contact-link" href="mailto:santhoshkg@iitb.ac.in">santhoshkg@iitb.ac.in <span aria-hidden="true">↗</span></a>
+      <div class="profile-links">
+        <a href="#publications">Papers &amp; thesis</a>
+        <span class="document"><a href="assets/docs/CV_Acad_SanthoshKG_Aug2026.pdf">CV (PDF)</a></span>
+      </div>
+      <p class="profile-note">Learning, planning, and strategic<br>decision-making under uncertainty.</p>
+    </aside>
 
-<h1>Santhosh Kumar Guguloth</h1>
+    <main id="main">
+      <nav class="navigation" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#background">Background</a><a href="#teaching">Teaching</a>
+      </nav>
+      <section id="about" class="intro">
+        <p class="eyebrow">Research at the intersection of learning &amp; planning</p>
+        <h1>Building intelligent agents<br>for uncertain worlds.</h1>
+        <p class="lead">I am Santhosh Kumar Guguloth, an AI/ML researcher working on reinforcement learning, multi-agent systems, and decision-making under imperfect information.</p>
+        <p>I successfully defended my PhD thesis at IIT Bombay on <strong>4 December 2026</strong>, under the supervision of <a href="https://www.cse.iitb.ac.in/~shivaram/">Prof. Shivaram Kalyanakrishnan</a>. My doctoral research developed <strong>RUDRA</strong>, an intelligent agent for Indian Rummy, combining simulation-based planning, policy search, and opponent modelling.</p>
+        <p>I am also interested in generative AI, large language models, and intelligent agent systems. Previously, I completed my MTech at the Indian Institute of Science, Bengaluru.</p>
+        <div class="topics" aria-label="Research interests"><span>Reinforcement learning</span><span>Multi-agent systems</span><span>Game theory</span><span>Monte Carlo planning</span></div>
+      </section>
 
-<p>
-    Department of Computer Science and Engineering<br>
-    Indian Institute of Technology Bombay
-</p>
+      <section id="highlights">
+        <div class="section-heading"><h2>Recent highlights</h2><span>01</span></div>
+        <ul class="news">
+          <li><time datetime="2026-12-04">Dec 2026</time><span>Successfully defended my PhD thesis at IIT Bombay.</span></li>
+          <li><span class="date">2026</span><span>Received the <strong>Dr. George B. Fernandes Award for Excellence in Research</strong>, CSE, IIT Bombay.</span></li>
+          <li><span class="date">2026</span><span>PRICAI paper on inference-based Monte Carlo simulations for Indian Rummy.</span></li>
+        </ul>
+      </section>
 
-<nav>
-    <a href="#about">About</a>
-    <a href="#research">Research</a>
-    <a href="#publications">Publications</a>
-    <a href="cv.pdf">CV</a>
-</nav>
+      <section id="research">
+        <div class="section-heading"><h2>Research &amp; selected projects</h2><span>02</span></div>
+        <article class="featured">
+          <p class="eyebrow">Doctoral research · IIT Bombay</p>
+          <h3>RUDRA: an intelligent Indian Rummy agent</h3>
+          <p>How can an agent make strong strategic decisions when it cannot see its opponent’s cards? My work brings together combinatorial hand evaluation, policy search, imperfect-information Monte Carlo simulation, opponent modelling, and learned state abstractions.</p>
+          <p>I built a C++ game engine, large-scale simulation and evaluation infrastructure, and a full-stack platform for human–agent experiments. In an evaluation with five expert participants, RUDRA won all five 320-game tournaments.</p>
+          <a href="#publications">Explore the papers and thesis <span aria-hidden="true">→</span></a>
+        </article>
+        <div class="project-grid">
+          <article><p class="eyebrow">IISc · 2018–2019</p><h3>Learning the robustness of SQL query plans</h3><p>MTech research in the Database Systems Lab, using deep learning to predict query-plan robustness, advised by Prof. Jayant R. Haritsa.</p></article>
+          <article><p class="eyebrow">Inter IIT Tech Meet · 2023</p><h3>Last-mile delivery hub optimisation</h3><p>Led a 14-member team developing a low-cost solution for the last-mile delivery hub problem. The project received a silver medal.</p></article>
+        </div>
+        <details><summary>More projects &amp; research experience</summary><ul class="detail-list"><li><strong>RUDRA commercialisation, 2023:</strong> customer discovery and platform development through the GDC I-NCUBATE programme at IIT Madras; coordinated four interns.</li><li><strong>IIT Bombay, 2019:</strong> reward shaping in Markov decision processes and curriculum learning for deep networks.</li><li><strong>IISc, 2018:</strong> adversarial neural dialogue generation, deep reinforcement learning for Atari games, and information bottleneck analysis of deep networks.</li></ul></details>
+      </section>
 
-<hr>
+      <section id="publications">
+        <div class="section-heading"><h2>Publications &amp; thesis</h2><span>03</span></div>
+        <article class="publication thesis">
+          <p class="eyebrow">PhD thesis · Defended December 2026</p>
+          <h3>A Champion Agent for Indian Rummy: Learning, Planning, and Strategic Decision-Making under Imperfect Information</h3>
+          <p>Santhosh Kumar Guguloth<br>Supervisor: Shivaram Kalyanakrishnan · IIT Bombay</p>
+          <span class="document"><a href="assets/docs/Santhosh_Thesis2026_IndianRummy.pdf">Read thesis (PDF)</a></span>
+        </article>
+        <article class="publication">
+          <p class="eyebrow">PRICAI 2026</p>
+          <h3>Inference-based Imperfect Information Monte-Carlo Simulations for Indian Rummy</h3>
+          <p><strong>Santhosh Kumar Guguloth</strong>, Shivaram Kalyanakrishnan</p>
+          <span class="document"><a href="assets/docs/Guguloth_RUDRA-SIM_PRICAI2026.pdf">Read paper (PDF)</a></span>
+        </article>
+        <article class="publication">
+          <p class="eyebrow">AAMAS 2025</p>
+          <h3>A View of the Certainty-Equivalence Method for PAC RL as an Application of the Trajectory Tree Method</h3>
+          <p>Shivaram Kalyanakrishnan, Sheel Shah, <strong>Santhosh Kumar Guguloth</strong></p>
+          <span class="document" data-document="assets/docs/aamas-2025.pdf" data-label="Read paper (PDF)"><span class="pending">PDF forthcoming</span></span>
+        </article>
+        <h3 class="subheading">Manuscripts under review</h3>
+        <article class="publication"><p class="eyebrow">Under review</p><h3>Rudra-PS: Combinatorial Hand Evaluation and Policy Search for Indian Rummy</h3><p><strong>Santhosh Kumar Guguloth</strong>, Shivaram Kalyanakrishnan</p></article>
+        <article class="publication"><p class="eyebrow">Under review</p><h3>Equilibrium Drop Strategy for Indian Rummy Tournament through Learned Abstractions</h3><p><strong>Santhosh Kumar Guguloth</strong>, Shivaram Kalyanakrishnan</p></article>
+        <h3 class="subheading">Patent</h3>
+        <article class="publication"><p class="eyebrow">Indian patent 554181 · Granted 12 November 2024</p><h3>An Intelligent Simulation-based Agent for Card Games</h3><p><strong>Santhosh Kumar Guguloth</strong>, Shivaram Kalyanakrishnan</p></article>
+        <noscript><p>The CV, thesis, and PRICAI paper are linked above. JavaScript is only needed to check availability of the AAMAS PDF.</p></noscript>
+      </section>
 
-<h2 id="about">About Me</h2>
+      <section id="background">
+        <div class="section-heading"><h2>Education &amp; experience</h2><span>04</span></div>
+        <div class="timeline">
+          <article><p class="date">2019–2026</p><div><h3>PhD research · Computer Science &amp; Engineering</h3><p>Indian Institute of Technology Bombay<br>Thesis defended 4 December 2026 · Supervisor: Prof. Shivaram Kalyanakrishnan</p></div></article>
+          <article><p class="date">2017–2019</p><div><h3>MTech · Computer Science &amp; Automation</h3><p>Indian Institute of Science, Bengaluru<br>Advisor: <a href="https://dsl.cds.iisc.ac.in/~haritsa/">Prof. Jayant R. Haritsa</a></p></div></article>
+          <article><p class="date">2015–2017</p><div><h3>Senior Technical Assistant-B</h3><p>Defence Electronics Research Laboratory, DRDO<br>Ministry of Defence · Hyderabad</p></div></article>
+          <article><p class="date">2014–2015</p><div><h3>Computer Instructor</h3><p>Sri Triveni Techno High School, Hyderabad</p></div></article>
+          <article><p class="date">2011–2014</p><div><h3>BE · Computer Science &amp; Engineering</h3><p>Chaitanya Bharathi Institute of Technology<br>Osmania University, Hyderabad</p></div></article>
+        </div>
+      </section>
 
-<p>
-    I successfully defended my PhD thesis at IIT Bombay
-    on December 4, 2026, under the supervision of
-    Prof. Shivaram Kalyanakrishnan.
-</p>
+      <section id="teaching">
+        <div class="section-heading"><h2>Teaching &amp; mentoring</h2><span>05</span></div>
+        <h3>Teaching assistant · IIT Bombay</h3>
+        <ul class="detail-list"><li><strong>EPGD Reinforcement Learning</strong> — Spring 2026</li><li><strong>CS 748: Advances in Intelligent and Learning Agents</strong> — Spring 2021, 2022, 2023</li><li><strong>CS 747: Foundations of Intelligent and Learning Agents</strong> — Autumn 2020, 2021, 2022</li></ul>
+        <p>I also taught Artificial Intelligence and Machine Learning at Government Polytechnic, Masab Tank (2021), and C/C++ programming at Sri Chaitanya Gowthami Degree College, Bhadradri (2022–2023).</p>
+      </section>
 
-<p>
-    My research focuses on developing intelligent agents
-    for sequential decision-making under uncertainty
-    and imperfect information.
-</p>
-
-<h2 id="research">Research Interests</h2>
-
-<ul>
-    <li>Artificial Intelligence</li>
-    <li>Multi-Agent Systems</li>
-    <li>Reinforcement Learning</li>
-    <li>Game Theory</li>
-    <li>Imperfect-Information Games</li>
-    <li>Monte Carlo Planning</li>
-</ul>
-
-<h2 id="publications">Publications</h2>
-
-<p>Publication details will be updated here.</p>
-
-<h2>Contact</h2>
-
-<a href="mailto:santhoshkg@iitb.ac.in">
-    santhoshkg@iitb.ac.in
-</a>
-
+      <section id="awards">
+        <div class="section-heading"><h2>Awards &amp; service</h2><span>06</span></div>
+        <ul class="news"><li><span class="date">2026</span><span>Dr. George B. Fernandes Award for Excellence in Research · IIT Bombay</span></li><li><span class="date">2023</span><span>Silver Medal · Inter IIT Tech Meet 11.0</span></li><li><span class="date">2022–2023</span><span>Coordinator · CSE PhD Monthly Meet, IIT Bombay</span></li><li><span class="date">2020</span><span>Prime Minister’s Research Fellowship</span></li><li><span class="date">2017</span><span>All India Rank 659 · GATE</span></li></ul>
+      </section>
+      <footer><p>Santhosh Kumar Guguloth <span aria-hidden="true">·</span> Updated December 2026</p><a href="#about">Back to top ↑</a></footer>
+    </main>
+  </div>
 </body>
 </html>
