@@ -9,8 +9,9 @@ The homepage links directly to these files:
 These links work without JavaScript. Keep filenames unchanged when replacing
 PDFs, or update their `href` attributes in `index.html` if you rename them.
 
-Optional: add `aamas-2025.pdf` here. The homepage checks for this file over
-HTTP/HTTPS and automatically replaces its “PDF forthcoming” label with a link.
+The AAMAS 2025 entry links directly to the proceedings PDF:
+https://www.ifaamas.org/Proceedings/aamas2025/pdfs/p1079.pdf
+No local copy is required.
 
 Commit the PDFs along with the homepage changes to make them available through
 GitHub Pages under `/assets/docs/`.

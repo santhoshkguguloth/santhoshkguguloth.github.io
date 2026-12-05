@@ -1,0 +1,13 @@
+# macOS metadata (in any directory)
+.DS_Store
+.DS_store
+._*
+
+# Windows metadata
+Thumbs.db
+Desktop.ini
+
+# Editor temporary and backup files
+*.swp
+*.swo
+*~
